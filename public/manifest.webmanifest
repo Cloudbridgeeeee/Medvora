@@ -1,0 +1,16 @@
+{
+  "name": "Medvora",
+  "short_name": "Medvora",
+  "description": "AI medicine demand forecasting that helps hospitals, pharmacy networks and medical stores plan purchases and stock transfers before essential medicines run out or expire.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f7f5",
+  "theme_color": "#f2f7f5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

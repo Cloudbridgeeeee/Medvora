@@ -1,4 +1,4 @@
-# Medvora — proposed AWS architecture
+# Medvora: proposed AWS architecture
 
 Medvora is designed on AWS so forecasts refresh as new dispensing data arrives, sensitive health-sector data stays protected in its region, and the platform scales from one pharmacy to a state network.
 
@@ -53,20 +53,20 @@ Writes plain-language weekly stock summaries and answers questions about availab
 
 ## Principles
 
-- **No patient identities needed** — Forecasts use aggregated dispensing quantities, not patient records.
-- **Accuracy you can see** — Forecast error is reported per product so teams know when to trust it.
-- **Scales with the network** — From one pharmacy to every public facility in a state.
+- **No patient identities needed**. Forecasts use aggregated dispensing quantities, not patient records.
+- **Accuracy you can see**. Forecast error is reported per product so teams know when to trust it.
+- **Scales with the network**. From one pharmacy to every public facility in a state.
 
 ## Safeguards
 
-- **Pharmacists approve** — Medvora recommends. A pharmacist or buyer approves every order and transfer.
-- **Confidence ranges** — Every forecast shows a range, and low-confidence products are clearly marked.
-- **No clinical advice** — Medvora plans stock. It never advises on prescribing, dosing or substitution.
-- **Protected data** — Aggregated data, encrypted in transit and at rest, isolated per organisation.
+- **Pharmacists approve**. Medvora recommends. A pharmacist or buyer approves every order and transfer.
+- **Confidence ranges**. Every forecast shows a range, and low-confidence products are clearly marked.
+- **No clinical advice**. Medvora plans stock. It never advises on prescribing, dosing or substitution.
+- **Protected data**. Aggregated data, encrypted in transit and at rest, isolated per organisation.
 
 ## MVP scope
 
-We start with your essential medicines across a handful of facilities. Medvora forecasts demand, recommends orders and transfers, and your pharmacists approve each plan — building the evidence for a wider rollout.
+We start with your essential medicines across a handful of facilities. Medvora forecasts demand, recommends orders and transfers, and your pharmacists approve each plan, building the evidence for a wider rollout.
 
 - Dispensing and stock data import
 - Forecasts for essential medicines
